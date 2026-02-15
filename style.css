@@ -1,0 +1,104 @@
+:root{
+  --red:#c1121f;
+  --green:#1b7f5a;
+  --dark:#1d1d1d;
+  --light:#f8f9fa;
+}
+
+body{
+  font-family:'Poppins',sans-serif;
+  background:#e0cccc;
+  color:#2d2d2d;
+}
+
+/* NAV */
+.nav-link{
+  font-weight:600;
+  color:#1d1d1d;
+}
+.nav-link.active{
+  color:var(--red);
+}
+
+/* HERO */
+.hero{
+  background: linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),
+              url('pizza.jpeg') center/cover no-repeat;
+  min-height:70vh;
+  display:flex;
+  align-items:center;
+  border-radius:22px;
+  box-shadow:0 20px 40px rgba(0,0,0,.25);
+  color:#fff;
+}
+.hero h1{
+  font-size:3rem;
+  font-weight:800;
+}
+
+/* SECTION */
+.section{margin-top:40px;}
+.section-title{
+  font-weight:800;
+  text-align:center;
+  margin-bottom:25px;
+}
+.section-title span{color:var(--red);}
+
+/* CARDS */
+.pro-card{
+  background:#fff;
+  border-radius:18px;
+  padding:22px;
+  box-shadow:0 15px 30px rgba(0,0,0,.08);
+}
+
+/* MENU */
+.menu-item{
+  display:flex;
+  justify-content:space-between;
+  border-bottom:1px dashed #ddd;
+  padding:10px 0;
+  font-weight:600;
+}
+.price{color:var(--green);font-weight:800;}
+
+/* GALLERY */
+.gallery img{
+  width:100%;
+  height:220px;
+  object-fit:cover;
+  border-radius:16px;
+}
+/* CONTACT */
+.contact{
+  background:var(--dark);
+  color:#fff;
+  border-radius:30px;
+  padding:70px;
+}
+
+/* WHATSAPP */
+.whatsapp{
+  position:fixed;
+  bottom:22px;
+  right:22px;
+  background:#25d366;
+  color:#fff;
+  width:58px;
+  height:58px;
+  border-radius:50%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:30px;
+  text-decoration:none;
+}
+
+/* FOOTER */
+footer{
+  text-align:center;
+  margin:25px 0;
+  font-size:14px;
+  color:#555;
+}
